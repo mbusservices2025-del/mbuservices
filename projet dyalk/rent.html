@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MBUS | Location & transferts</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <h1 class="logo">MBUS Transport & Travel</h1>
+        <nav class="nav">
+          <a href="index.html">Accueil</a>
+          <a href="about.html">À propos</a>
+          <a href="services.html">Services</a>
+          <a href="reach-out.html">Assistance</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page">
+      <div class="container">
+        <header>
+          <p class="eyebrow">Location & transferts</p>
+          <h1>Louez le véhicule idéal</h1>
+          <p>
+            Berline VIP, SUV, minibus ou autocar : chauffeurs pros, ponctuels et sûrs.
+            Indique tes besoins, on s’occupe du reste.
+          </p>
+          <div class="pill-list" style="margin-top: 0.8rem;">
+            <span class="pill">Support 24/7</span>
+            <span class="pill">De 1 à 50+ passagers</span>
+            <span class="pill">Aéroports & villes</span>
+            <span class="pill">Options VIP & groupes</span>
+          </div>
+        </header>
+
+        <section class="form-card">
+          <form class="form-grid form-vertical" id="rentForm">
+            <div class="field">
+              <label for="rent-name">Nom complet</label>
+              <input id="rent-name" name="name" placeholder="Nom et prénom" required />
+            </div>
+            <div class="field">
+              <label for="rent-email">Email</label>
+              <input id="rent-email" name="email" type="email" required />
+            </div>
+            <div class="field">
+              <label for="rent-whatsapp">Numéro WhatsApp</label>
+              <input id="rent-whatsapp" name="whatsapp" type="tel" placeholder="+212..." required />
+            </div>
+            <div class="field">
+              <label for="rent-passengers">Nombre de passagers</label>
+              <input id="rent-passengers" name="passengers" type="number" min="1" placeholder="ex : 12" />
+            </div>
+            <div class="field">
+              <label for="rent-from">Départ</label>
+              <input id="rent-from" name="from" placeholder="Adresse ou aéroport de départ" />
+            </div>
+            <div class="field">
+              <label for="rent-to">Arrivée</label>
+              <input id="rent-to" name="to" placeholder="Adresse ou ville d’arrivée" />
+            </div>
+            <div class="field">
+              <label for="rent-date">Date / horaire souhaité</label>
+              <input id="rent-date" name="date" type="datetime-local" />
+            </div>
+            <div class="field">
+              <label for="rent-type">Type de transport souhaité</label>
+              <select id="rent-type" name="types">
+                <option value="" disabled selected>Choisir un véhicule</option>
+                <option>Mini Coach</option>
+                <option>Minibus</option>
+                <option>Minibus VIP</option>
+                <option>Minibus Executive</option>
+                <option>Passenger Van</option>
+                <option>VIP cars</option>
+                <option>Berlines</option>
+                <option>4x4 & SUV</option>
+                <option>Autocars & bus de tourisme</option>
+                <option>Minivan premium</option>
+                <option>Limousine</option>
+                <option>Transport événementiel</option>
+                <option>Shuttle aéroport</option>
+                <option>Autre (sur demande)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>Options souhaitées</label>
+              <div class="checkbox-list">
+                <label><input type="checkbox" name="options" value="wifi" /> Wi‑Fi & eau à bord</label>
+                <label><input type="checkbox" name="options" value="guide" /> Chauffeur bilingue / guide</label>
+                <label><input type="checkbox" name="options" value="baby-seat" /> Sièges bébé / enfant</label>
+                <label><input type="checkbox" name="options" value="vip" /> Accueil VIP aéroport</label>
+              </div>
+            </div>
+            <div class="field">
+              <label for="rent-notes">Détails (lieu, dates, volume de trajets)</label>
+              <textarea id="rent-notes" name="notes" rows="3" placeholder="Précise les trajets, horaires, contraintes..."></textarea>
+            </div>
+            <div class="field" style="display: flex; gap: 0.8rem; flex-wrap: wrap;">
+              <button class="btn-primary" type="submit">Envoyer la demande</button>
+              <a class="btn-secondary" href="index.html">Retour à l’accueil</a>
+            </div>
+          </form>
+          <div class="alert" id="rentAlert">Merci ! Nous revenons vers vous rapidement.</div>
+
+          <div class="trust-grid">
+            <div class="step-card">
+              <h4>1) Brief rapide</h4>
+              <p class="muted">Tu précises date, trajet, volume et options.</p>
+            </div>
+            <div class="step-card">
+              <h4>2) Devis express</h4>
+              <p class="muted">Réponse sous quelques minutes avec le véhicule adapté.</p>
+            </div>
+            <div class="step-card">
+              <h4>3) Prêt à rouler</h4>
+              <p class="muted">Chauffeur pro, suivi en temps réel, support 24/7.</p>
+            </div>
+          </div>
+
+          <div class="cta-banner">
+            <strong>Un besoin urgent ?</strong>
+            <span class="muted">Contacte-nous, on te confirme une solution en priorité.</span>
+            <a class="btn-primary" href="tel:+212000000000" style="padding: 0.6rem 1rem;">Appeler</a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <small>MBUS Transport & Travel Services · Location & transferts</small>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
