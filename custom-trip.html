@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MBUS | Voyage sur mesure</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <h1 class="logo">MBUS Transport & Travel</h1>
+        <nav class="nav">
+          <a href="index.html">Accueil</a>
+          <a href="about.html">À propos</a>
+          <a href="services.html">Services</a>
+          <a href="reach-out.html">Assistance</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page">
+      <div class="container">
+        <header>
+          <p class="eyebrow">Voyage personnalisé</p>
+          <h1>Crée ton séjour sur mesure</h1>
+          <p>
+            Dis-nous tes dates, ton style de transport et d’hébergement, et nous organisons
+            le reste : chauffeur, guide, hôtels/riads ou simple transport.
+          </p>
+        </header>
+
+        <section class="form-card">
+          <form class="form-grid" id="customForm">
+            <div class="field">
+              <label for="custom-name">Nom complet</label>
+              <input id="custom-name" name="name" required />
+            </div>
+            <div class="field">
+              <label for="custom-email">Email</label>
+              <input id="custom-email" name="email" type="email" required />
+            </div>
+            <div class="field">
+              <label for="custom-whatsapp">Numéro WhatsApp</label>
+              <input id="custom-whatsapp" name="whatsapp" type="tel" required />
+            </div>
+            <div class="field">
+              <label for="custom-nights">Nuits prévues</label>
+              <input id="custom-nights" name="nights" type="number" min="1" />
+            </div>
+            <div class="field">
+              <label for="custom-arrival">Jour d’arrivée</label>
+              <input id="custom-arrival" name="arrival" type="date" />
+            </div>
+            <div class="field">
+              <label for="custom-leave">Jour de départ</label>
+              <input id="custom-leave" name="leave" type="date" />
+            </div>
+            <div class="field">
+              <label for="custom-transport">Type de transport</label>
+              <select id="custom-transport" name="transport">
+                <option>VIP car</option>
+                <option>Berline</option>
+                <option>SUV / 4x4</option>
+                <option>Minibus</option>
+                <option>Autocar</option>
+                <option>Transport adapté (PMR)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="custom-accommodation">Type d’hébergement</label>
+              <select id="custom-accommodation" name="accommodation">
+                <option>Hôtel</option>
+                <option>Riad</option>
+                <option>Hôtel de luxe</option>
+                <option>Budget</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>Services souhaités</label>
+              <div class="checkbox-list">
+                <label><input type="checkbox" name="services" value="guide" /> Chauffeur + guide</label>
+                <label><input type="checkbox" name="services" value="hotels" /> Hotels / riads</label>
+                <label><input type="checkbox" name="services" value="transport-only" /> Transportation-only option</label>
+              </div>
+            </div>
+            <div class="field">
+              <label for="custom-notes">Détails et préférences</label>
+              <textarea id="custom-notes" name="notes" rows="3"></textarea>
+            </div>
+            <div class="field" style="grid-column: 1 / -1; display: flex; gap: 0.8rem; flex-wrap: wrap;">
+              <button class="btn-primary" type="submit">Envoyer la demande</button>
+              <a class="btn-secondary" href="circuits.html">Voir les circuits</a>
+            </div>
+          </form>
+          <div class="alert" id="customAlert">Demande envoyée ! Nous répondons sous peu.</div>
+        </section>
+
+        <section class="reviews-stack">
+          <h3>Clients satisfaits</h3>
+          <div class="testimonials">
+            <article class="testimonial">
+              <p>“Programme personnalisé parfait, chauffeurs ponctuels et guides top.”</p>
+              <span class="author">Agence UK</span>
+            </article>
+            <article class="testimonial">
+              <p>“Options flexibles et réactivité exemplaire, merci MBUS.”</p>
+              <span class="author">Groupe corporate</span>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <small>MBUS Transport & Travel Services · Séjours sur mesure</small>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
+
+

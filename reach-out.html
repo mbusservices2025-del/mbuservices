@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MBUS | Assistance & contact</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <h1 class="logo">MBUS Transport & Travel</h1>
+        <nav class="nav">
+          <a href="index.html">Accueil</a>
+          <a href="about.html">À propos</a>
+          <a href="services.html">Services</a>
+          <a class="active" href="reach-out.html">Assistance</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page">
+      <div class="container">
+        <header>
+          <p class="eyebrow">Support</p>
+          <h1>Reach out</h1>
+          <p>Un souci avec votre compte ou une demande urgente ? Envoyez-nous un message.</p>
+        </header>
+
+        <section class="form-card">
+          <form class="form-grid" id="reachForm">
+            <div class="field">
+              <label for="reach-name">Nom</label>
+              <input id="reach-name" name="name" required />
+            </div>
+            <div class="field">
+              <label for="reach-email">Email</label>
+              <input id="reach-email" name="email" type="email" required />
+            </div>
+            <div class="field">
+              <label for="reach-issue">Quel est votre souci ?</label>
+              <textarea id="reach-issue" name="issue" rows="4" required></textarea>
+            </div>
+            <div class="field" style="grid-column: 1 / -1; display: flex; gap: 0.8rem; flex-wrap: wrap;">
+              <button class="btn-primary" type="submit">Envoyer</button>
+              <a class="btn-secondary" href="index.html">Retour</a>
+            </div>
+          </form>
+          <div class="alert" id="reachAlert">Message reçu ! Nous revenons vers vous.</div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <small>MBUS Transport & Travel Services · Assistance</small>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
+
+

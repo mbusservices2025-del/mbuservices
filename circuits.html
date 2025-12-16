@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MBUS | Circuits & excursions</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <h1 class="logo">MBUS Transport & Travel</h1>
+        <nav class="nav">
+          <a href="index.html">Accueil</a>
+          <a href="about.html">À propos</a>
+          <a href="services.html">Services</a>
+          <a href="reach-out.html">Assistance</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page">
+      <div class="container">
+        <header>
+          <p class="eyebrow">Circuits prêts</p>
+          <h1>Excursions au Maroc</h1>
+          <p>
+            Nos circuits clés en main pour découvrir le Maroc : désert, côtes, montagnes,
+            villes impériales et nature.
+          </p>
+        </header>
+
+        <section class="circuits-grid">
+          <article class="circuit-card">
+            <img
+              class="circuit-image"
+              src="IMAGES/Discover A Swimming Paradise In Morocco's Mystery Valley.jpeg"
+              alt="Excursions à la journée depuis Marrakech"
+            />
+            <div class="circuit-body">
+              <h3>Excursions à la journée – Marrakech</h3>
+              <p>Vallées verdoyantes, cascades et désert aux portes de Marrakech.</p>
+              <ul>
+                <li>Vallée de l’Ourika</li>
+                <li>Cascades d’Ouzoud</li>
+                <li>Désert d’Agafay</li>
+                <li>Essaouira</li>
+              </ul>
+            </div>
+            <form class="circuit-form" id="circuitForm-day">
+              <div class="field">
+                <label for="day-name">Nom complet</label>
+                <input id="day-name" name="name" placeholder="Nom et prénom" required />
+              </div>
+              <div class="field">
+                <label for="day-email">Email</label>
+                <input id="day-email" name="email" type="email" required />
+              </div>
+              <div class="field">
+                <label for="day-date">Date souhaitée</label>
+                <input id="day-date" name="date" type="date" />
+              </div>
+              <div class="field">
+                <label for="day-people">Nombre de personnes</label>
+                <input id="day-people" name="people" type="number" min="1" />
+              </div>
+              <button class="btn-primary" type="submit">Réserver cette excursion</button>
+            </form>
+            <div class="alert" id="circuitAlert-day">Demande envoyée pour les excursions à la journée.</div>
+          </article>
+
+          <article class="circuit-card">
+            <img
+              class="circuit-image"
+              src="IMAGES/_ (32).jpeg"
+              alt="Circuits de 2 à 5 jours dans le sud"
+            />
+            <div class="circuit-body">
+              <h3>Circuits 2–5 jours – Sud du Maroc</h3>
+              <p>Entre kasbahs, vallées et désert pour une immersion complète.</p>
+              <ul>
+                <li>Ouarzazate & Aït Ben Haddou</li>
+                <li>Vallée du Dadès</li>
+                <li>Merzouga & Erg Chebbi</li>
+              </ul>
+            </div>
+            <form class="circuit-form" id="circuitForm-south">
+              <div class="field">
+                <label for="south-name">Nom complet</label>
+                <input id="south-name" name="name" required />
+              </div>
+              <div class="field">
+                <label for="south-email">Email</label>
+                <input id="south-email" name="email" type="email" required />
+              </div>
+              <div class="field">
+                <label for="south-dates">Dates envisagées</label>
+                <input id="south-dates" name="dates" type="text" placeholder="ex : 12–15 mai" />
+              </div>
+              <div class="field">
+                <label for="south-people">Nombre de personnes</label>
+                <input id="south-people" name="people" type="number" min="1" />
+              </div>
+              <button class="btn-primary" type="submit">Réserver ce circuit</button>
+            </form>
+            <div class="alert" id="circuitAlert-south">Demande envoyée pour le circuit Sud du Maroc.</div>
+          </article>
+
+          <article class="circuit-card">
+            <img
+              class="circuit-image"
+              src="IMAGES/ATV Morocco Sahara Desert Camping.jpeg"
+              alt="Expériences désertiques"
+            />
+            <div class="circuit-body">
+              <h3>Expériences désertiques</h3>
+              <p>Dunes dorées, nuits étoilées et bivouacs de luxe.</p>
+              <ul>
+                <li>Balades à dos de dromadaire</li>
+                <li>Bivouacs de luxe</li>
+                <li>Nuits sous tente berbère</li>
+              </ul>
+            </div>
+            <form class="circuit-form" id="circuitForm-desert">
+              <div class="field">
+                <label for="desert-name">Nom complet</label>
+                <input id="desert-name" name="name" required />
+              </div>
+              <div class="field">
+                <label for="desert-email">Email</label>
+                <input id="desert-email" name="email" type="email" required />
+              </div>
+              <div class="field">
+                <label for="desert-nights">Nombre de nuits</label>
+                <input id="desert-nights" name="nights" type="number" min="1" />
+              </div>
+              <button class="btn-primary" type="submit">Réserver le désert</button>
+            </form>
+            <div class="alert" id="circuitAlert-desert">Demande envoyée pour l’expérience désert.</div>
+          </article>
+
+          <article class="circuit-card">
+            <img class="circuit-image" src="IMAGES/_ (28).jpeg" alt="Tours culturels" />
+            <div class="circuit-body">
+              <h3>Tours culturels & historiques</h3>
+              <p>Médinas, kasbahs et villages traditionnels accompagnés de guides.</p>
+              <ul>
+                <li>Médinas & souks</li>
+                <li>Kasbahs & sites historiques</li>
+                <li>Villages et vie berbère</li>
+              </ul>
+            </div>
+            <form class="circuit-form" id="circuitForm-cultural">
+              <div class="field">
+                <label for="cultural-name">Nom complet</label>
+                <input id="cultural-name" name="name" required />
+              </div>
+              <div class="field">
+                <label for="cultural-email">Email</label>
+                <input id="cultural-email" name="email" type="email" required />
+              </div>
+              <div class="field">
+                <label for="cultural-city">Ville de départ</label>
+                <input id="cultural-city" name="city" placeholder="ex : Marrakech" />
+              </div>
+              <button class="btn-primary" type="submit">Réserver ce tour</button>
+            </form>
+            <div class="alert" id="circuitAlert-cultural">Demande envoyée pour le tour culturel.</div>
+          </article>
+
+          <article class="circuit-card">
+            <img class="circuit-image" src="IMAGES/_ (30).jpeg" alt="Nature & aventure" />
+            <div class="circuit-body">
+              <h3>Nature & aventure</h3>
+              <p>Randonnées, montagnes de l’Atlas et activités outdoor.</p>
+              <ul>
+                <li>Randonnées & trekking</li>
+                <li>Montagnes de l’Atlas</li>
+                <li>Activités outdoor</li>
+              </ul>
+            </div>
+            <form class="circuit-form" id="circuitForm-nature">
+              <div class="field">
+                <label for="nature-name">Nom complet</label>
+                <input id="nature-name" name="name" required />
+              </div>
+              <div class="field">
+                <label for="nature-email">Email</label>
+                <input id="nature-email" name="email" type="email" required />
+              </div>
+              <div class="field">
+                <label for="nature-activity">Type d’activité</label>
+                <input id="nature-activity" name="activity" placeholder="ex : randonnée, canyoning" />
+              </div>
+              <button class="btn-primary" type="submit">Réserver l’aventure</button>
+            </form>
+            <div class="alert" id="circuitAlert-nature">Demande envoyée pour l’excursion nature.</div>
+          </article>
+
+          <article class="circuit-card">
+            <img class="circuit-image" src="IMAGES/_ (34).jpeg" alt="Voyages personnalisés" />
+            <div class="circuit-body">
+              <h3>Voyages personnalisés</h3>
+              <p>Programmes sur mesure pour groupes, couples et entreprises.</p>
+              <ul>
+                <li>Itinéraires personnalisés</li>
+                <li>Transport, hôtels, repas</li>
+                <li>Guides & coordination totale</li>
+              </ul>
+            </div>
+            <form class="circuit-form" id="circuitForm-custom">
+              <div class="field">
+                <label for="custom-name">Nom complet</label>
+                <input id="custom-name" name="name" required />
+              </div>
+              <div class="field">
+                <label for="custom-email">Email</label>
+                <input id="custom-email" name="email" type="email" required />
+              </div>
+              <div class="field">
+                <label for="custom-details">Détails du voyage</label>
+                <input
+                  id="custom-details"
+                  name="details"
+                  placeholder="Dates, villes, style de voyage..."
+                />
+              </div>
+              <button class="btn-primary" type="submit">Demander ce voyage</button>
+            </form>
+            <div class="alert" id="circuitAlert-custom">Demande envoyée pour un voyage sur mesure.</div>
+          </article>
+        </section>
+
+        
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <small>MBUS Transport & Travel Services · Circuits & excursions</small>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
